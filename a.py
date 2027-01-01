@@ -6,6 +6,6 @@ Created on Fri Jan  1 10:11:33 2027
 @author: vamshiodela
 """
 
-a=10
+a=30
 b=20
 print(a*b)
